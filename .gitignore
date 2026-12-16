@@ -1,0 +1,20 @@
+# C build outputs
+*.exe
+*.o
+*.obj
+*.pdb
+a.out
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local settings and backups
+.env
+.env.*
+!.env.example
+.vscode/
+*.bak
+*.zip
