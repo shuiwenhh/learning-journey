@@ -2,6 +2,12 @@
 
 我把自己写过的练习按主题放在这里。学 C 时，我关心指针指向哪里、数据在内存里怎么排。学 Python 时，我用短脚本把字节变换的每一步打印出来，对照手算结果。
 
+## Pwn 学习笔记
+
+[知识地图与 18 张概念卡](notes/pwn/README.md) · [最初五道练习](notes/pwn/basics.md) · [第一个月的面试复盘](notes/pwn/first-month.md)
+
+从两道题看「删除」的不同含义。读一读[文件名消失后仍然存在的映射](notes/pwn/first-month.md#heart)，再看看[订单删除后没有更新的状态](notes/pwn/first-month.md#orders)。
+
 ## 从两个小问题开始
 
 - **快指针先走几步？** 打开 [倒数第 k 个节点](learn/03_data_structures/kth_from_end.c)，画出 `A → B → C → NULL`。假设两个指针都从 A 出发，找倒数第二个节点时，慢指针最后要停在 B。快指针停在 C 和停在 NULL，起步时分别要领先几步？
