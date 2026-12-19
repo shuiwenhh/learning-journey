@@ -20,6 +20,8 @@
     // return 0;
 // }
 
+
+/*
 typedef struct {
     char key[30];
     int value;
@@ -55,6 +57,7 @@ int main(){
     return 0;
 }
 
+*/
 
 
 
